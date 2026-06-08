@@ -1,0 +1,8 @@
+{
+  "name": "Projects-03-微信发卷",
+  "description": "每日定时通过微信发送保定市四年级语数英期末真题试卷",
+  "status": "active",
+  "skills": ["send-daily-papers"],
+  "created": "2026-06-04",
+  "updated": "2026-06-08"
+}
